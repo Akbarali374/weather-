@@ -5,10 +5,13 @@
 }
 
 body {
-  background: #222;
   display: flex;
   align-items: center;
   justify-content: center;
+  background-image: url("https://suret.pics/uploads/posts/2023-09/1695452704_2-32.jpg");
+  background-size: cover; /* yoki contain */
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .card {
@@ -64,7 +67,6 @@ body {
 .weather h2 {
   font-size: 45px;
   font-weight: 400;
-  
 }
 
 .details {
@@ -91,7 +93,21 @@ body {
   margin-top: -6px;
 }
 
-.error{
+.error {
   font-size: 18px;
   margin-top: 10px;
+}
+
+h3 {
+  font-size: 35px;
+  padding: 10px;
+  border: 2px solid;
+  background-color: rgba(0, 255, 255, 0.436);
+  width: 190px;
+  border-radius: 20px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+h3 img {
+  width: 29px;
 }
