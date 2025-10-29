@@ -111,3 +111,55 @@ h3 {
 h3 img {
   width: 29px;
 }
+
+@media (max-width: 600px) {
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://suret.pics/uploads/posts/2023-09/1695452704_2-32.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+  }
+  .search button {
+    border: none;
+    outline: none;
+    background-color: #ebfffc;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    display: none;
+  }
+  .card {
+    width: 90%;
+    max-width: 470px;
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    color: #fff;
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+    height: 700;
+  }
+  .error {
+    font-size: px;
+    margin-top: 10px;
+  }
+  h3 img {
+    width: 19px;
+  }
+
+  h3 {
+    font-size: 25px;
+    padding: 10px;
+    border: 2px solid;
+    background-color: rgba(0, 255, 255, 0.436);
+    width: 190px;
+    border-radius: 20px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+  }
+}
